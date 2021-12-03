@@ -1,4 +1,6 @@
-# Hardware: AWS EC2
+# Hardware and Frequency: 
+
+Hardware: AWS EC2
 
 Frequency: Updates once per week compiling the changes we made that week, website will be running 24/7
 
