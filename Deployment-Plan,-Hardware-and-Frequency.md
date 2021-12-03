@@ -12,3 +12,8 @@ Friday Plan:
 8:00 am - Soren finalizes last edits
 
 10:52 - 11:17 pm - Deploy website during homeroom
+
+***
+# Our Process
+
+We will be deploying during homeroom. If our Deployment Manager knows he's going to be absent the day of deployment, our deployment process would happen at 12 am on Thursday night, and all changes should be finalized before 11 pm. 
