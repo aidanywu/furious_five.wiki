@@ -5,8 +5,8 @@ Frequency: Updates once per week compiling the changes we made that week, websit
 ***
 # Deployment Plan
 
-## Friday
+Friday Plan:
 
-8:00am - Soren finalizes last edits
+8:00 am - Soren finalizes last edits
 
 10:52-11:17 pm - Deploy website during homeroom
