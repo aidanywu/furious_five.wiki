@@ -16,11 +16,4 @@
 	- Equivalent of digital fidget toy
 
 > **From this brainwrite, technical ideas for this project include:**
-User login function
-User information save function
-Embedded music player (e.g. embedded Spotify playlist on [I Miss My Cafe](https://imissmycafe.com))
-Journal page that takes and displays user input
-A set of journal page 'layouts' or designs
-Calendar page that displays user input from the journals page
-Page w/ timer that tracks Pomodoro study intervals for the user
-Minigames/puzzles page including simple games like tic-tac-toe or pong
+User login function, user information save function, embedded music player (e.g. embedded Spotify playlist on [I Miss My Cafe](https://imissmycafe.com)), journal page that takes and displays user input, a set of journal page 'layouts' or designs, calendar page that displays user input from the journals page, page w/ timer that tracks Pomodoro study intervals for the user, minigames/puzzles page including simple games like tic-tac-toe or pong
