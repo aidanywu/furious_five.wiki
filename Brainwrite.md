@@ -15,8 +15,8 @@
 - Minigames/puzzles page
 	- Equivalent of digital fidget toy
 
-**From this brainwrite, technical ideas for this project include:**
-> User login function
+> **From this brainwrite, technical ideas for this project include:**
+- User login function
 - User information save function
 - Embedded music player (e.g. embedded Spotify playlist on [I Miss My Cafe](https://imissmycafe.com))
 - Journal page that takes and displays user input
