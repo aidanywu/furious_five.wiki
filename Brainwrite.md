@@ -14,3 +14,8 @@
 	- Customizable timer ring sound
 - Minigames/puzzles page
 	- Equivalent of digital fidget toy
+
+From this brainwrite, the technical ideas for this project are:
+- User login function created using databases
+- Embedded music player (e.g. embedded Spotify playlist on [I Miss My Cafe](https://imissmycafe.com)
+- 
