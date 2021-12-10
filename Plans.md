@@ -13,6 +13,8 @@ Friday Plan:
 
 10:52 - 11:17 pm - Deploy website during homeroom
 
+If William can't deploy: Soren, William W, Aiden, Vaishavi
+
 ***
 # Our Process
 
