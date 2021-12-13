@@ -9,9 +9,9 @@ Frequency: Updates once per week compiling the changes we made that week, websit
 
 Friday Plan:
 
-8:00 am - Soren finalizes last edits
+11:00 PM - All Edits Due
 
-10:52 - 11:17 pm - Deploy website during homeroom
+- then, William L deploys
 
 If William can't deploy: Soren, William W, Aiden, Vaishavi
 
