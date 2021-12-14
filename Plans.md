@@ -27,13 +27,23 @@ As for tasks themselves, we plan to work on at least one issue on our scrum boar
 
 # Steps for pushing changes to the website
 
+
+Go on to https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Instances
+
+Connect to the instance. It should boot up a command prompt.
+
+***
+
 1.ubuntu@ip-172-31-4-121:~$ cd furious_five/
 
+The next line in the console should read:
 ubuntu@ip-172-31-4-121:~/furious_five$
 
 2. git pull: ubuntu@ip-172-31-4-121:~/furious_five$ git pull
 
 3. ubuntu@ip-172-31-4-121:~/furious_five$ source homesite/bin/activate
+
+The next line in the console should read:
 (homesite) ubuntu@ip-172-31-4-121:~/furious_five$
 
 4. (homesite) ubuntu@ip-172-31-4-121:~/furious_five$ pip install -r requirements.txt
