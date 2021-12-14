@@ -30,7 +30,7 @@ As for tasks themselves, we plan to work on at least one issue on our scrum boar
 
 Go on to https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Instances
 
-Connect to the instance. It should boot up a command prompt. Then execute the following commands below:
+Connect to the instance. It should boot up a command prompt. Then execute the following commands below, making sure to only type the code AFTER THE DOLLAR SIGN (the rest should already be there to the left of where you can type):
 
 ***
 
