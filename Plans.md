@@ -25,7 +25,7 @@ We will be deploying during homeroom. If our Deployment Manager knows he's going
 As for tasks themselves, we plan to work on at least one issue on our scrum board per week per member (though we hope that everyone will complete 2-3 or more). 
 
 
-# Steps for pushing changes to the website
+# Steps for updating the website
 
 
 Go on to https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Instances
