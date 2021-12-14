@@ -16,8 +16,30 @@ Friday Plan:
 If William can't deploy: Soren, William W, Aiden, Vaishavi
 
 ***
+
+
 # Our Process
 
 We will be deploying during homeroom. If our Deployment Manager knows he's going to be absent the day of deployment, our deployment process would happen at 12 am on Thursday night, and all changes should be finalized before 11 pm. 
 
 As for tasks themselves, we plan to work on at least one issue on our scrum board per week per member (though we hope that everyone will complete 2-3 or more). 
+
+
+# Steps for pushing changes to the website
+
+1.ubuntu@ip-172-31-4-121:~$ cd Fire-Alarm/
+ubuntu@ip-172-31-4-121:~/Fire-Alarm$
+2. git pull: ubuntu@ip-172-31-4-121:~/Fire-Alarm$ git pull
+3. ubuntu@ip-172-31-4-121:~/Fire-Alarm$ source homesite/bin/activate
+(homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$
+4. (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$ pip install -r requirements.txt
+...
+5. (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$ sudo systemctl restart homesite.service
+(homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$
+
+
+
+
+
+10:48 PM
+in place of fire-alarm you will do your folder name ...furious_five
