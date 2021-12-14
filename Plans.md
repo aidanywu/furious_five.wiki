@@ -29,11 +29,14 @@ As for tasks themselves, we plan to work on at least one issue on our scrum boar
 
 1.ubuntu@ip-172-31-4-121:~$ cd Fire-Alarm/
 ubuntu@ip-172-31-4-121:~/Fire-Alarm$
+
 2. git pull: ubuntu@ip-172-31-4-121:~/Fire-Alarm$ git pull
+
 3. ubuntu@ip-172-31-4-121:~/Fire-Alarm$ source homesite/bin/activate
 (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$
+
 4. (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$ pip install -r requirements.txt
-...
+
 5. (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$ sudo systemctl restart homesite.service
 (homesite) ubuntu@ip-172-31-4-121:~/Fire-Alarm$
 
