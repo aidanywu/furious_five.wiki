@@ -58,3 +58,53 @@ The next line in the console should read:
 
 10:48 PM
 in place of fire-alarm you will do your folder name ...furious_five
+
+#Nginx Configuration File
+
+server {
+
+    listen 80;
+
+    listen [::]:80;
+
+    server_name idea.nighthawkcodingsociety.com;
+
+
+
+    location / {
+
+        include proxy_params;
+
+        proxy_pass http://unix:/home/ubuntu/furious_five/homesite.sock;
+
+    }
+
+}
+
+## Service Configuration File 
+
+[Unit]
+
+Description=Gunicorn instance to serve homesite web project
+
+After=network.target
+
+
+
+[Service]
+
+User=ubuntu
+
+Group=www-data
+
+WorkingDirectory=/home/ubuntu/furious_five
+
+Environment="PATH=/home/ubuntu/furious_five/homesite/bin"
+
+ExecStart=/home/ubuntu/furious_five/homesite/bin/gunicorn --workers 3 --bind unix:homesite.sock -m 007 main:app
+
+
+
+[Install]
+
+WantedBy=multi-user.target
