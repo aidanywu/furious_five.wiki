@@ -6,4 +6,4 @@
 
 2. Our Scrumboard: [https://github.com/aidanywu/furious_five/projects/1](https://github.com/aidanywu/furious_five/projects/1)
 
-3. Our Deployed Website: [furiousfive.tk](furiousfive.tk)
+3. Our Deployed Website: [https://furiousfive.tk](https://furiousfive.tk)
