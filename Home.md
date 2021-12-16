@@ -17,6 +17,8 @@
 
 4. Study Notebooks
 
+Video: https://drive.google.com/file/d/11OT_TNkOE0WFgxlsCirwZfqN0wybw4IW/view?usp=sharing
+
 5. "Brain Break" MiniGames (Week 3 - Tik-Tak-Toe and Rock-Paper-Scissors)
 
 
