@@ -67,7 +67,7 @@ server {
 
     listen [::]:80;
 
-    server_name idea.nighthawkcodingsociety.com;
+    server_name furiousfive.tk;
 
 
 
