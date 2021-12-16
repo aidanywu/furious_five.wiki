@@ -59,7 +59,7 @@ The next line in the console should read:
 10:48 PM
 in place of fire-alarm you will do your folder name ...furious_five
 
-#Nginx Configuration File
+## Nginx Configuration File
 
 server {
 
