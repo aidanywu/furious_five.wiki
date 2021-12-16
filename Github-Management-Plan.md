@@ -5,7 +5,7 @@
 To work on a new feature or commit onto the main branch, create a new nonmain branch and work on the feature there by pushing commits onto the new nonmain branch. If bugs are found after the pull request is merged or the branch is deleted, a new branch called [feature]bugfix will be created and the bug fix will occur on that branch.
 
 ## Commit and Pull Request Procedure
-Committing and pushing directly onto the main branch has been disabled.  After the feature is done, either notify the Github Admin or wait until Thursday 9-10pm when the Github Admin merges pull requests. Branches will be deleted after the pull request is complete. Bug testing occurs on the nonmain branch so the final pull request should be the fully completed feature. 
+Committing and pushing directly onto the main branch has been disabled. After the feature is done, either notify the Github Admin or wait until Thursday 9-10pm when the Github Admin merges pull requests. Branches will be deleted after the pull request is complete. Bug testing occurs on the nonmain branch so the final pull request should be the fully completed feature. 
 
 Schedule:
 Github Admin will merge pull requests on Thursday at 9-10pm.
