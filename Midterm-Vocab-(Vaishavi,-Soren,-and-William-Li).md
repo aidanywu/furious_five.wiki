@@ -1,22 +1,34 @@
 # APCSP Mid Vocab (worked on by Vaishavi, Soren, and William Li)
 
-A binary system a numeric system of base two using two digits (0 and 1); we used binary in the Binary Lightbulb project from Tri 1, where certain binary numbers that would turn on and off would result in the lightbulb sequence turning on and off). A bit is a single binary digit used to store information/data in a computer (in our Binary Lightbulb project from first Tri, each binary digit that was represented into a lightbulb was a bit!). Hexadecimal is a numeric system with base 16 using digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F (can be used in hex codes in images, for example, to color them; ex: #971c1c). A nibble is four bits or half of an eight-bit byte (can be represented by a hexadecimal digit) (ex: 0110). A Byte is a group of 8 bits (ex: 00011100) 
+A binary system a numeric system of base two using two digits (0 and 1); we used binary in the Binary Lightbulb project from Tri 1, where certain binary numbers that would turn on and off would result in the lightbulb sequence turning on and off). A bit is a single binary digit used to store information/data in a computer (in our Binary Lightbulb project from first Tri, each binary digit that was represented into a lightbulb was a bit!). A Byte is a group of 8 bits (ex: 00011100) 
+
+![](https://cdn.kastatic.org/googleusercontent/0zw192LXsHphioLOEwcMMq81dSmtF8pMMwBnyQ2XlNA40D8IDZJ486e8wU-z67k6VclmeID48LbyXDPnRbrW7ZX2)
+
+![](file:///Users/vaishavijay/Desktop/Screen%20Shot%202022-01-19%20at%2010.33.02%20PM.png)
+
+Hexadecimal is a numeric system with base 16 using digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F (can be used in hex codes in images, for example, to color them; ex: #971c1c). A nibble is four bits or half of an eight-bit byte (can be represented by a hexadecimal digit) (ex: 0110). We have used hex codes in all of our project's CSS/SCSS (stylistic) elements.
+
+![](https://dataveld.com/wp-content/uploads/2019/12/Power-BI-Theme-Color-Reference.png)
 
 Lossless Compression is a compression technique where no data is lost. An example of this is PNG formats, which is noted for its more clear images but have more data and thus more information behind the image that software has to process through to display. Lossy Compression is a compression technique that removes redundant data, so some data is lost. An example of this JPEG whch has a higher compression rate resulting in a lower quality but more compact image. 
 
-Metadata is data that describes other data. For exmaple, a jpeg image may have metadata information of the user data who took the picture, the date and time it was taken, how many pixels it is, etc.
+![](https://i.pcmag.com/imagery/encyclopedia-terms/lossless-compression-lossy.fit_lim.size_1050x.gif)
 
-A Computer Network is any system that connects computers and other devices through communication media to allow the transmission of information/data.
+Metadata is data that describes other data. For example, a jpeg image may have metadata information of the user data who took the picture, the date and time it was taken, how many pixels it is, etc. A Computer Network is any system that connects computers and other devices through communication media to allow the transmission of information/data.
+
+![](https://uploads-ssl.webflow.com/6087db3cbaa248cd720ccdc5/614c46bdf145b3468601fc67_Illustration-What%20is%20metadata_%20(1).png)
 
 Parallel Computing is a representation of any model in which a program is split into smaller simultaneously-running pieces. Distributed computing is any model in which programs are run by multiple computers simultaneously
 
+![](https://www.researchgate.net/profile/Catalin-Boja/publication/274284241/figure/fig2/AS:667863463518220@1536242466914/Difference-between-distributed-and-parallel-system.jpg)
+
 Protocol - a standard set of rules that let's electronic devices communicate with each other ( this allows for proper communication of the rules and procedures necessary to run a program)
 
-Web API - Web Application Programming Interface; allows for different components of software to interact with/exchange data/functionality through common web communication protocols
+Web API - Web Application Programming Interface; allows for different components of software to interact with/exchange data/functionality through common web communication protocols. Blueprints - a blueprint is a plan or an outline that helps guide the process of creating some kind of software. An example of this is Figma or Google Slides, which can be used as a template for how a site will look in a browser. It could also relate to databases, which is a special file that contains information of a software and it's specifications to compose the structure of a certain database (ex: https://docs.google.com/presentation/d/1c807StJW4zLvx77AQM418lahMuPuvcK3G9xoHWW4eNY/edit#slide=id.ged3369d0c1_7_5).
 
-Blueprints - a blueprint is a plan or an outline that helps guide the process of creating some kind of software. An example of this is Figma or Google Slides, which can be used as a template for how a site will look in a browser. It could also relate to databases, which is a special file that contains information of a software and it's specifications to compose the structure of a certain database (ex: https://docs.google.com/presentation/d/1c807StJW4zLvx77AQM418lahMuPuvcK3G9xoHWW4eNY/edit#slide=id.ged3369d0c1_7_5)
+![](file:///Users/vaishavijay/Desktop/Screen%20Shot%202022-01-20%20at%2012.50.21%20PM.png)
 
-TCP/IP is Transmission Control Protocol/Internet Protocol (let's computers connect to and exchange information over the internet). HTTP is HyperText Transfer Protocol. This is primarily used for transmitting web pages on the internet for user interaction and usage of a page.
+TCP/IP is Transmission Control Protocol/Internet Protocol and let's computers connect to and exchange information over the internet. HTTP is HyperText Transfer Protocol. This is primarily used for transmitting web pages on the internet for user interaction and usage of a page.
 
 GET is a command used to request a file from a Web server. POST is Computer self-test to make sure the computer is fully functioning (stands for Power-On Self-Test). MVC is the “model, view, control” design pattern used to describe the relationship between user interfaces and databases.
 
