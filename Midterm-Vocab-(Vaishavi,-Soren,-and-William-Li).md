@@ -2,9 +2,9 @@
 
 Binary - a numeric system of base two using two digits (0 and 1); we used binary in the Binary Lightbulb project from Tri 1, where certain binary numbers that would turn on and off would result in the lightbulb sequence turning on and off)
 
-Hexadecimal - a numeric system with base 16 using digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F (can be used in hex codes in images, for example, to color them; ex: #971c1c)
-
 Bit - a single binary digit used to store information/data in a computer (in our Binary Lightbulb project from first Tri, each binary digit that was represented into a lightbulb was a bit!)
+
+Hexadecimal - a numeric system with base 16 using digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F (can be used in hex codes in images, for example, to color them; ex: #971c1c)
 
 Nibble - four bits or half of an eight bit byte (can be represented by a hexadecimal digit) (ex: 0110)
 
@@ -22,7 +22,7 @@ Parallel Computing - any model in which a program is split into smaller simultan
 
 Distributed computing - any model in which programs are run by multiple computers simultaneously
 
-Protocol - a standard set of rules that let's electronic devices communicate with each other
+Protocol - a standard set of rules that let's electronic devices communicate with each other ( this allows for proper communication of the rules and procedures necessary to run a program)
 
 Web API - Web Application Programming Interface; allows for different components of software to interact with/exchange data/functionality through common web communication protocols
 
@@ -30,7 +30,7 @@ Blueprints - a blueprint is a plan or an outline that helps guide the process of
 
 TCP/IP - Transmission Control Protocol/Internet Protocol (let's computers connect to and exchange information over the internet)
 
-HTTP - HyperText Transfer Protocol (used for transmitting web pages on the internet)
+HTTP - HyperText Transfer Protocol. This is primarily used for transmitting web pages on the internet for user interaction and usage of a page.
 
 GET: Command used to request a file from a Web server
 POST: Computer self-test to make sure the computer is fully functioning (stands for Power-On Self-Test)
