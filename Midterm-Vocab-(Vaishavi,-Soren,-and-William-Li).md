@@ -12,6 +12,8 @@ Hexadecimal is a base sixteen numerical system using characters 0, 1, 2, 3, 4, 5
 
 Lossless Compression is a form of data compression where the data can be fully recovered after compression (ex: GZIP, Brotli, WebP, and PNG formats) 
 
+Lossy Compression is a form of data compression where the data cannot be full recovered after compression (Some data is lost as a result of the compression. Examples include TIFF, GIF, and JPEG formats)
+
 ![](https://i.pcmag.com/imagery/encyclopedia-terms/lossless-compression-lossy.fit_lim.size_1050x.gif)
 
 Metadata is data that provides information on other data (For example, a .jpeg image may have attributed data describing its resolution, time taken, etc. Note that metadata is not information directly used to construct the image but other information attributed to an image)
