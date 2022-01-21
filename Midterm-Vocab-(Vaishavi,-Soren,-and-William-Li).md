@@ -33,16 +33,18 @@ Web API - Web Application Programming Interface; allows for different components
 
 ![](file:///Users/vaishavijay/Desktop/Screen%20Shot%202022-01-20%20at%2012.50.21%20PM.png)
 
-TCP/IP is Transmission Control Protocol/Internet Protocol and let's computers connect to and exchange information over the internet. HTTP is HyperText Transfer Protocol. This is primarily used for transmitting web pages on the internet for user interaction and usage of a page.
+TCP/IP is Transmission Control Protocol/Internet Protocol and let's computers connect to and exchange information over the internet. HTTP is HyperText Transfer Protocol. This is primarily used for transmitting web pages on the internet for user interaction and usage of a page. GET is a command used to request a file from a Web server. POST is Computer self-test to make sure the computer is fully functioning (stands for Power-On Self-Test). MVC is the “model, view, control” design pattern used to describe the relationship between user interfaces and databases.
 
-GET is a command used to request a file from a Web server. POST is Computer self-test to make sure the computer is fully functioning (stands for Power-On Self-Test). MVC is the “model, view, control” design pattern used to describe the relationship between user interfaces and databases.
+![](https://www.guru99.com/images/2/032020_0831_GETvsPOSTKe1.png)
 
-CRUD is the functions of a database (“Create, read, update, delete”). FETCH is a command used fro Data retrieval of software by a computer.
+CRUD is the functions of a database (“Create, read, update, delete”). FETCH is a command used for Data retrieval of software by a computer. Async (Asynchronous) methods allow long running operations to happen while threads are returned to the pool. Async frees up the thread while it is waiting. Execution continues on in your program, and when the call returns from the server, a “callback” function is executed.
 
-Async: Asynchronous. Async methods allow long running operations to happen while threads are returned to the pool. Async frees up the thread while it is waiting. Execution continues on in your program, and when the call returns from the server, a “callback” function is executed.
+![](https://s33046.pcdn.co/wp-content/uploads/2018/12/word-image-228.png) ![](https://phoenixnap.com/kb/wp-content/uploads/2021/12/git-pull-vs-git-fetch.png)
 
 REST: Representational state transfer (software architecture style) uses http to access data with “GET, PUT, POST and DELETE”
 API/Library: application programming interface- a software intermediary that allows two applications to interact. Library is the source.
+
+![](https://miro.medium.com/max/782/1*EbBD6IXvf3o-YegUvRB_IA.jpeg)
 
 OOP is Computer programming model focused on “objects” (stands for “Object Oriented Programming”). A class is a code template/blueprint for creating objects, providing initial values for the program. Attributes are any kind of data stored inside a class or instance. They represent states or qualities of the class or method
 
