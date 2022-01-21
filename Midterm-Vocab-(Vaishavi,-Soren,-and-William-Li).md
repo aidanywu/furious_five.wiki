@@ -4,6 +4,10 @@ A binary number system is a base two numerical system using exclusively the digi
 
 ![](https://cdn.kastatic.org/googleusercontent/0zw192LXsHphioLOEwcMMq81dSmtF8pMMwBnyQ2XlNA40D8IDZJ486e8wU-z67k6VclmeID48LbyXDPnRbrW7ZX2)
 
+Nibble - Four bits. Also referred to as a half byte or a tetrade. (e.g. 1010, like from yesterday’s Quizizz quiz)
+
+Byte - A group of 8 bits (e.g. 00011100)
+
 ![](file:///Users/vaishavijay/Desktop/Screen%20Shot%202022-01-19%20at%2010.33.02%20PM.png)
 
 Hexadecimal is a base sixteen numerical system using characters 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F. In the world of digital data, this system can be used to represent colors (Hex codes, like #971c1c or #ffffff)
