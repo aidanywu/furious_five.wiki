@@ -23,6 +23,8 @@ Metadata is data that provides information on other data (For example, a .jpeg i
 
 ![](https://uploads-ssl.webflow.com/6087db3cbaa248cd720ccdc5/614c46bdf145b3468601fc67_Illustration-What%20is%20metadata_%20(1).png)
 
+Computer Network - A system of connected computers to allow the transmission of data
+
 Parallel Computing is a representation of any model in which a program is split into smaller simultaneously-running pieces. Distributed computing is any model in which programs are run by multiple computers simultaneously
 
 ![](https://www.researchgate.net/profile/Catalin-Boja/publication/274284241/figure/fig2/AS:667863463518220@1536242466914/Difference-between-distributed-and-parallel-system.jpg)
