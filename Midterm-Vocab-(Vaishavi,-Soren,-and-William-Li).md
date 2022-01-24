@@ -20,7 +20,7 @@
 
 **Computer Network:** A system of connected computers to allow the transmission of data
 
-**Parallel computing:** A model in which a program is split into simultaneously-running pieces
+[**Parallel computing:**](https://www.hp.com/us-en/shop/tech-takes/parallel-computing-and-its-modern-uses#:~:text=The%20Intel%C2%AE%20processors%20that,each%20have%204%20processing%20cores.) A model in which a program is split into simultaneously-running pieces
 
 **Distributed computing:** A model in which a program is run by multiple computers simultaneously
 
