@@ -36,7 +36,7 @@
 
 **GET:** Command used to request a file from a Web server
 
-**POST:** Computer self-test to make sure the computer is fully functioning (stands for Power-On Self-Test)
+**POST:** A request method supported by HTTP and used by the World Wide Web. It is often used when uploading a file or when submitting a completed web form.
 
 **MVC:** Software design pattern where program logic is divided into three elements (model, view, and control)
 
