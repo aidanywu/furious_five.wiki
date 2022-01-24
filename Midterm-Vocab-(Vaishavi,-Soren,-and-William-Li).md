@@ -62,11 +62,11 @@
 
 **Object:** An instance of a class (e.g. if a class states that each object must have an ID, name, and birthdate, an object of that class would be a specific ID, name, and birthdate)
 
-**Procedures/Functions:** A defined group of commands within a program
+[**Procedures/Functions:**](https://github.com/wangzi190/portfolio/blob/master/animation.js) A defined group of commands within a program
 
 **Data abstraction:** The representation of data in a simpler form (e.g. representing each “oop” in “loop scoop swoop droop” with a % symbol to simplify the string)
 
-[**Procedural Abstraction:**](https://github.com/wangzi190/portfolio/blob/master/animation.js) Defining a number of commands (the procedure) as a function for the sake of simplification, allowing the procedure to be called anywhere else in the program it is defined in
+[**Procedural Abstraction:**](https://docs.google.com/presentation/d/1Ge3Lm3G1t_jbNuJPRGwupBFpUP43lpbendWVPkqd_eU/edit#slide=id.g10b7dd8d242_0_51) Defining a number of commands (the procedure) as a function for the sake of simplification, allowing the procedure to be called anywhere else in the program it is defined in
 
 **Sort:** Organizing items of a list in a specified order
 
