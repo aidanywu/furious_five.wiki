@@ -38,7 +38,7 @@
 
 **MVC:** Software design pattern where program logic is divided into three elements (model, view, and control)
 
-[MVC](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/200px-MVC-Process.svg.png)
+![MVC](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/200px-MVC-Process.svg.png)
 
 [**CRUD:**](https://csp.nighthawkcodingsociety.com/crud_api) The functions of a database (“Create, read, update, delete”)
 
