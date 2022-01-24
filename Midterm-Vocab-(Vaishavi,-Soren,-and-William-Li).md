@@ -1,5 +1,3 @@
-# APCSP Mid Vocab (by Vaishavi, Soren, and William Li)
-
 **Binary:** A base two numerical system using exclusively the digits 0 and 1. In computing, the 0 represents the “off” state while the 1 represents “on.” All digital data is stored as 1s and 0s. The Binary Lightbulb project from Tri 1 is a good example of the variety of data that binary numbers can represent.
 
 **Hexadecimal:** A base sixteen numerical system using characters 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F. In the world of digital data, this system can be used to represent colors (Hex codes, like #971c1c or #ffffff)
@@ -42,7 +40,7 @@
 
 **REST:** Software style created specifically to guide the development for the foundation of the World Wide Web (WWW)
 
-**API/Library:** text
+**API/Library:** An API (Application Programming Interface) is a third party software that allows multiple applications to communicate with each other, whereas a library is a collection of predefined functions or otherwise reusable code that programmers can use for their work
 
 **OOP:** “Object oriented programming,” refers to a computer programming model with a focus on abstract data types called “objects”
 
