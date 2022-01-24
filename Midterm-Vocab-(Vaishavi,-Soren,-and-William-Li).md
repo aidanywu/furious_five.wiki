@@ -12,7 +12,7 @@
 
 **Lossy Compression:** A form of data compression where the data cannot be fully recovered after compression (Some data is lost as a result of the compression. Examples include TIFF, GIF, and JPEG formats)
 
-**Metadata:** Data that provides information on other data (For example, a .jpeg image may have attributed data describing its resolution, time taken, etc. Note that metadata is not information directly used to construct the image but other information attributed to an image)
+[**Metadata:**](https://csp.nighthawkcodingsociety.com/starter/rgb) Data that provides information on other data (For example, a .jpeg image may have attributed data describing its resolution, time taken, etc. Note that metadata is not information directly used to construct the image but other information attributed to an image)
 
 **Computer Network:** A system of connected computers to allow the transmission of data
 
