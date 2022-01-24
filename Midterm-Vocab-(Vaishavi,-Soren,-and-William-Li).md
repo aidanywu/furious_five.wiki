@@ -32,7 +32,7 @@
 
 **HTTP:** HTTP - Application-level Internet protocol (stands for Hypertext Transfer Protocol). Used for transmitting web pages on the Internet for user interaction
 
-![HTTP and REST](https://miro.medium.com/max/782/1*EbBD6IXvf3o-YegUvRB_IA.jpeg | width=400)
+<img src="https://miro.medium.com/max/782/1*EbBD6IXvf3o-YegUvRB_IA.jpeg" alt="HTTP and REST" width="400px">
 
 **GET:** Command used to request a file from a Web server
 
