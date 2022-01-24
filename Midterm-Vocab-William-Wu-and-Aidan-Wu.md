@@ -119,4 +119,4 @@ Binary search searches from the middle number then goes up or down depending if 
 
 Blueprints
 A plan or outline for a piece of software to guide the process.
-Ex: file that contains information of a structure of a databse.
+Ex: file that contains information of a structure of a database.
