@@ -32,7 +32,7 @@
 
 **HTTP:** HTTP - Application-level Internet protocol (stands for Hypertext Transfer Protocol). Used for transmitting web pages on the Internet for user interaction
 
-<img src="https://miro.medium.com/max/782/1*EbBD6IXvf3o-YegUvRB_IA.jpeg" alt="HTTP and REST" width="400px">
+<img src="https://miro.medium.com/max/782/1*EbBD6IXvf3o-YegUvRB_IA.jpeg" alt="HTTP and REST" width="450px">
 
 **GET:** Command used to request a file from a Web server
 
@@ -40,7 +40,7 @@
 
 **MVC:** Software design pattern where program logic is divided into three elements (model, view, and control)
 
-![MVC](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/200px-MVC-Process.svg.png)
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/200px-MVC-Process.svg.png" alt="MVC" width="375px">
 
 [**CRUD:**](https://csp.nighthawkcodingsociety.com/crud_api) The functions of a database (“Create, read, update, delete”)
 
