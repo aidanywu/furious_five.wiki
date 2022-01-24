@@ -56,7 +56,7 @@
 
 **Class:** A blueprint (guide w/ listed attributes) for creating objects.
 
-**Attribute:** A characteristic (some attributed value) of an instance of an object
+**Attribute:** A characteristic (some attributed value) of an instance of a class
 
 **Method:** A procedure or function associated with an object that allows the object to perform some action (e.g. modify itself or return some of its attributes)
 
