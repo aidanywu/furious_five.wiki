@@ -46,7 +46,7 @@
 
 **FETCH:** Retrieving data, or transferring it from one place to another (e.g. from an SQL database to a computer program)
 
-**Async:** A process that operates independently of other processes (so, without being dependent on some event in the program to occur to run). Asynchronous database operations = more activity than manual or synchronous operations.
+**Async:** A process that operates independently of other processes (so, without being dependent on some event in the program to occur to run).
 
 **REST:** Software style created specifically to guide the development for the foundation of the World Wide Web (WWW)
 
