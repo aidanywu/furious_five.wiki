@@ -1,8 +1,8 @@
-**Binary:** A base two numerical system using exclusively the digits 0 and 1. In computing, the 0 represents the “off” state while the 1 represents “on.” All digital data is stored as 1s and 0s. The Binary Lightbulb project from Tri 1 is a good example of the variety of data that binary numbers can represent.
+[**Binary:**](https://csp.nighthawkcodingsociety.com/starter/binary) A base two numerical system using exclusively the digits 0 and 1. In computing, the 0 represents the “off” state while the 1 represents “on.” All digital data is stored as 1s and 0s.
 
-**Hexadecimal:** A base sixteen numerical system using characters 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F. In the world of digital data, this system can be used to represent colors (Hex codes, like #971c1c or #ffffff)
+[**Hexadecimal:**](https://github.com/wangzi190/flask_portfolio/blob/main/templates/Minilabs/binary.html) A base sixteen numerical system using characters 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, and F. In the world of digital data, this system can be used to represent colors (Hex codes, like #971c1c or #ffffff)
 
-**Bit:** A single digit, generally either 0 or 1. Smallest unit of storage (in our Binary Lightbulb project from first Tri, each “lightbulb,” which represented either a 0 or 1, was a bit)
+[**Bit:**](https://csp.nighthawkcodingsociety.com/starter/binary) A single digit, generally either 0 or 1. Smallest unit of storage (in our Binary Lightbulb project from first Tri, each “lightbulb,” which represented either a 0 or 1, was a bit)
 
 **Nibble:** Four bits. Also referred to as a half byte or a tetrade. (e.g. 1010, like from yesterday’s Quizizz quiz)
 
