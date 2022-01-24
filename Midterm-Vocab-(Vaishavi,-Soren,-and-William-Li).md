@@ -56,7 +56,7 @@
 
 **Data abstraction:** The representation of data in a simpler form (e.g. representing each “oop” in “loop scoop swoop droop” with a % symbol to simplify the string)
 
-**Procedural Abstraction:** Defining a number of commands (the procedure) as a function for the sake of simplification, allowing the procedure to be called anywhere else in the program it is defined in
+[**Procedural Abstraction:**](https://github.com/wangzi190/portfolio/blob/master/animation.js) Defining a number of commands (the procedure) as a function for the sake of simplification, allowing the procedure to be called anywhere else in the program it is defined in
 
 **Sort:** Organizing items of a list in a specified order
 
