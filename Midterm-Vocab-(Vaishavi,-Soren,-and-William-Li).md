@@ -40,7 +40,7 @@
 
 **REST:** Software style created specifically to guide the development for the foundation of the World Wide Web (WWW)
 
-**API/Library:** An API (Application Programming Interface) is a third party software that allows multiple applications to communicate with each other, whereas a library is a collection of predefined functions or otherwise reusable code that programmers can use for their work
+**[API](https://github.com/aidanywu/furious_five/blob/main/templates/about/williamli.html)/Library:** An API (Application Programming Interface) is a third party software that allows multiple applications to communicate with each other, whereas a library is a collection of predefined functions or otherwise reusable code that programmers can use for their work
 
 **OOP:** “Object oriented programming,” refers to a computer programming model with a focus on abstract data types called “objects”
 
