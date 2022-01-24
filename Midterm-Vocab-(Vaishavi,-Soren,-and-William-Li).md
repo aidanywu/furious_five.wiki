@@ -24,6 +24,8 @@
 
 **Distributed computing:** A model in which a program is run by multiple computers simultaneously
 
+![distributed computing](https://cdn.kastatic.org/ka-perseus-images/47237c3a5e0ddf5dab2dee90f20049e4e3235c4b.svg)
+
 **Protocol:** A set of guidelines for data communication
 
 **TCP/IP:** A common set of standards for Internet communication (stands for Transmission Control Protocol/Internet Protocol)
