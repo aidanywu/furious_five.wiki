@@ -30,7 +30,7 @@
 
 **TCP/IP:** A common set of standards for Internet communication (stands for Transmission Control Protocol/Internet Protocol)
 
-**HTTP:** HTTP - Application-level Internet protocol (stands for Hypertext Transfer Protocol). Used for transmitting web pages on the Internet for user interaction
+**HTTP:** Application-level Internet protocol (stands for Hypertext Transfer Protocol). Used for transmitting web pages on the Internet for user interaction
 
 <img src="https://miro.medium.com/max/782/1*EbBD6IXvf3o-YegUvRB_IA.jpeg" alt="HTTP and REST" width="450px">
 
