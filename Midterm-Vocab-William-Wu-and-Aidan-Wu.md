@@ -127,8 +127,10 @@ an abstract data type with the addition of polymorphism and inheritance
 Section of your code that does a specific task. Makes it easier to troubleshoot the code.
 
 ### Data/procedural Abstraction
-Procedural abstraction: the separation of the logical properties of an action from the details of how the action is implemented
-Data abstraction: the separation of the logical properties of data from the details of how the data are represented
+#### Procedural abstraction
+the separation of the logical properties of an action from the details of how the action is implemented
+#### Data abstraction
+the separation of the logical properties of data from the details of how the data are represented
 
 ### Sort
 Organizing items into a specific order
