@@ -54,7 +54,7 @@
 
 **OOP:** “Object oriented programming,” refers to a computer programming model with a focus on abstract data types called “objects”
 
-**Class:** A blueprint (guide w/ listed attributes) for creating objects.
+[**Class:**](https://docs.google.com/presentation/d/1-iP24mg6av1OFVUo4gOlAxOOW-HMPr48Y51DvdJeirU/edit#slide=id.g1069e863974_3_11) A blueprint (guide w/ listed attributes) for creating objects.
 
 **Attribute:** A characteristic (some attributed value) of an instance of a class
 
