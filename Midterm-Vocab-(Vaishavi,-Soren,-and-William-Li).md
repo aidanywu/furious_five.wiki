@@ -8,6 +8,8 @@
 
 **Byte:** A group of 8 bits (e.g. 00011100) 
 
+![bit, nibble, and byte example](https://www.dataunitconverter.com/blog/images/bit-nibble-byte-1.png)
+
 **Lossless Compression:** A form of data compression where the data can be fully recovered after compression (ex: GZIP, Brotli, WebP, and PNG formats)
 
 **Lossy Compression:** A form of data compression where the data cannot be fully recovered after compression (Some data is lost as a result of the compression. Examples include TIFF, GIF, and JPEG formats)
