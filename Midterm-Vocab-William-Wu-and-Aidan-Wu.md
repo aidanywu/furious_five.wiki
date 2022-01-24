@@ -38,7 +38,7 @@ Parallel computing: separate parts of an overall complex task are broken up and 
 Distributed computing: Distributed system is a system whose components are located on different networked computers, which communicate and coordinate their actions by passing messages to one another from any system multiple processors connected by a communication network
 
 Protocol
-Guidelines for data communication
+Guidelines for data communication (set of rules)
 Computer networks use communication protocols to transfer and communicate information
 Ex: Wired networking
 
@@ -48,7 +48,7 @@ set of communications protocols used in the Internet and similar computer networ
 HTTP
 Stands for Hypertext Transfer Protocol
 Application-level Internet protocol
-Allows users to interact with with HTML by transmitting hypertext messages between clients and servers. Establish a connection
+Allows users to interact with HTML by transmitting hypertext messages between clients and servers. Establish a connection
 
 GET
 used to used to request data from a specified resource and appends form data to the URL in name or value pair.
@@ -56,7 +56,7 @@ used to used to request data from a specified resource and appends form data to 
 POST
 Used to send data to a server to create/update a resource
 Stored in the request body of the HTTP request
-Similar to GET. However, POST sends data back.
+Similar to GET. However, POST sends data back. Kind of like a self-test.
 
 MVC
 Stands for Model–view–controller, a software design pattern commonly used for developing user interfaces that divide the related program logic into three interconnected elements
@@ -76,7 +76,7 @@ FETCH
 the retrieval of data by a software program, script, or hardware device
 
 API/Library
-a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, or other service
+a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, library, or other service
 
 REST
 Stands for “representational state transfer,” is an application programming interface (API or web API) that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services
@@ -84,7 +84,7 @@ Stands for “representational state transfer,” is an application programming 
 OOP
 Computer programming model focused on “objects”
 Stands for Object Oriented Programming
-Predefined programming modular units to make programming easier to maintain
+Predefined programming modular units to make programming easier to maintain, especially in classes
 Used on fibonacci.py and palindrome.py
 
 Asynch
@@ -119,3 +119,4 @@ Binary search searches from the middle number then goes up or down depending if 
 
 Blueprints
 A plan or outline for a piece of software to guide the process.
+Ex: file that contains information of a structure of a databse.
