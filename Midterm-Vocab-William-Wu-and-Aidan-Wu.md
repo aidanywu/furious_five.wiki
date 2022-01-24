@@ -56,7 +56,7 @@ Distributed system is a system whose components are located on different network
 Guidelines for data communication (set of rules)
 Computer networks use communication protocols to transfer and communicate information
 
-Ex: Wired networking, TCP, OSPF
+Ex: Wired networking, DSL, USB, Bluetooth, Ethernet, TCP, OSPF, UDP, IP, HTTP, WWW, BGP, DHCP, DNS, FTP, LDAP, NTP, RIP, SMTP, SSH, Telnet, SSL, XMAPP, ICMP, IPsec, ARP.
 
 ### TCP/IP
 set of communications protocols used in the Internet and similar computer networks. TCP and IP work together to deliver data between computers.
