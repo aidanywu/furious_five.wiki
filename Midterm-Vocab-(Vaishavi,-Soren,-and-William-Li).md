@@ -32,7 +32,7 @@
 
 **MVC:** Software design pattern where program logic is divided into three elements (model, view, and control)
 
-**CRUD:** The functions of a database (“Create, read, update, delete”)
+[**CRUD:**](https://csp.nighthawkcodingsociety.com/crud_api) The functions of a database (“Create, read, update, delete”)
 
 **FETCH:** Retrieving data, or transferring it from one place to another (e.g. from an SQL database to a computer program)
 
