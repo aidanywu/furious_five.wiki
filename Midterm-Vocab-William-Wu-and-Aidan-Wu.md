@@ -25,10 +25,12 @@ Example: 10101010
 
 ### Lossless/Lossy Compression
 
-##### Lossless Compression - Data compression where no data is lost
+#### Lossless Compression
+Data compression where no data is lost
 
 Lossless ex: ZIP, GZIP
-##### Lossy Compression - Data compression where data is lost (makes the file smaller)
+#### Lossy Compression
+Data compression where data is lost (makes the file smaller)
 
 Lossy ex: TIFF, GIF, PNG
 
@@ -40,8 +42,10 @@ Two or more computers connected so that they may share data
 These computer networks use communication protocols to transfer and communicate information
 
 ### Parallel/Distributed computing
-##### Parallel computing: separate parts of an overall complex task are broken up and run simultaneously on multiple CPUs, reducing the time needed for processing
-##### Distributed computing: Distributed system is a system whose components are located on different networked computers, which communicate and coordinate their actions by passing messages to one another from any system multiple processors connected by a communication network
+#### Parallel computing
+separate parts of an overall complex task are broken up and run simultaneously on multiple CPUs, reducing the time needed for processing
+#### Distributed computing
+Distributed system is a system whose components are located on different networked computers, which communicate and coordinate their actions by passing messages to one another from any system multiple processors connected by a communication network
 
 ### Protocol
 Guidelines for data communication (set of rules)
@@ -131,8 +135,10 @@ Organizing items into a specific order
 Used in search.
 
 ### Search-Linear/Binary
-##### Linear search searches one by one though data.
-##### Binary search searches from the middle number then goes up or down depending if the number is greater or lesser, then repeats. Data has to be sorted.
+#### Linear search
+searches one by one though data.
+#### Binary search
+searches from the middle number then goes up or down depending if the number is greater or lesser, then repeats. Data has to be sorted.
 
 ### Blueprints
 A plan or outline for a piece of software to guide the process.
