@@ -1,4 +1,4 @@
-# APCSP Mid Vocab (worked on by Vaishavi, Soren, and William Li)
+**APCSP Mid Vocab (worked on by Vaishavi, Soren, and William Li)**
 
 A binary number system is a base two numerical system using exclusively the digits 0 and 1. In computing, the 0 represents the “off” state while the 1 represents “on.” Boiled down completely, all digital data is stored as 1s and 0s. The Binary Lightbulb project from Tri 1 is a good example of the variety of data that binary numbers can represent.
 
