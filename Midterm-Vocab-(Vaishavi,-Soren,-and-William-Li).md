@@ -14,7 +14,7 @@
 
 **Lossy Compression:** A form of data compression where the data cannot be fully recovered after compression (Some data is lost as a result of the compression. Examples include TIFF, GIF, and JPEG formats)
 
-![lossless vs lossy](https://user-images.githubusercontent.com/57303754/150861418-31a5b3c6-f52d-4108-9e0d-9746b5ed40fb.PNG)
+![lossless vs lossy](https://i.pcmag.com/imagery/encyclopedia-terms/lossless-compression-lossy.fit_lim.size_1050x.gif)
 
 [**Metadata:**](https://csp.nighthawkcodingsociety.com/starter/rgb) Data that provides information on other data (For example, a .jpeg image may have attributed data describing its resolution, time taken, etc. Note that metadata is not information directly used to construct the image but other information attributed to an image)
 
