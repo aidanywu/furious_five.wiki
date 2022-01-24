@@ -32,6 +32,8 @@
 
 **HTTP:** HTTP - Application-level Internet protocol (stands for Hypertext Transfer Protocol). Used for transmitting web pages on the Internet for user interaction
 
+![HTTP and REST](https://miro.medium.com/max/782/1*EbBD6IXvf3o-YegUvRB_IA.jpeg)
+
 **GET:** Command used to request a file from a Web server
 
 **POST:** Computer self-test to make sure the computer is fully functioning (stands for Power-On Self-Test)
