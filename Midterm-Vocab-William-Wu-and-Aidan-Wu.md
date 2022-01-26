@@ -170,7 +170,7 @@ searches from the middle number then goes up or down depending if the number is 
 ![binarysearch.png](https://i.postimg.cc/85ctmx7Y/binarysearch.png)
 
 ### Blueprints
-A plan or outline for a piece of software to guide the process.
+A plan or outline for a piece of software to guide the process. Register a blueprint and then have approutes named according to the blueprint. 
 
 Ex: file that contains information of a structure of a database.
 
