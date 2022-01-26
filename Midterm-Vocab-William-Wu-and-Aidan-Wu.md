@@ -141,7 +141,7 @@ programmed procedure that is defined as part of a class. It can be included in a
 an abstract data type with the addition of polymorphism and inheritance
 
 ### Procedures/Functions
-Section of your code that does a specific task. Makes it easier to troubleshoot the code.
+Section of your code that does a specific task. Makes it easier to troubleshoot the code. Has parameters and return values.
 
 ![procedures.png](https://i.postimg.cc/QCR4tSxy/Procedures-Functions.png)
 
