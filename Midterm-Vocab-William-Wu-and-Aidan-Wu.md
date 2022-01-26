@@ -105,7 +105,7 @@ The functions of a database
 It can manage and control databases storing information (ex: username and password)
 
 ### FETCH
-the retrieval of data by a software program, script, or hardware device
+the retrieval of data by a software program, script, or hardware device. Used in search bar
 
 ### API/Library
 a set of functions and procedures allowing the creation of applications that access the features or data of an operating system, application, library, or other service
