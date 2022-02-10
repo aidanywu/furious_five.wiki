@@ -8,11 +8,12 @@ Details - running currently in project (Home -> Subject List -> Math Calculator)
 
 WIP - fixing styling (fix weird resizing in display view-?)
 
+
 ## Aidan Wu and William Wu
 
 Project - [Rock Paper Scissors](https://github.com/aidanywu/furious_five/blob/main/templates/minigames/rockpaperscissors.html)
 
 Details - running currently in project (Home -> Minigames -> Rock Paper Scissors)
 
-WIP - Adding a better GUI
+WIP - Adding a better GUI and more functionality
 
