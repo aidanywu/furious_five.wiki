@@ -1,4 +1,4 @@
-# Vaishavi Jayashankar
+## Vaishavi Jayashankar
 
 Project - [4-Function Calculator](https://docs.google.com/document/d/1ihcfASxU-qed3BZCdALNmFjTqxmxcIAFpRq286g-K6c/edit?usp=sharing)
 
