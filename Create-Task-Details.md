@@ -19,7 +19,7 @@ WIP - Adding a better GUI and more functionality
 
 ## William Li
 
-Project - [Timer}(https://github.com/aidanywu/furious_five/blob/main/templates/timer.html)
+Project - [Timer](https://github.com/aidanywu/furious_five/blob/main/templates/timer.html)
 
 Details - running currently in project (Home -> Timekeeping -> Tomato Timer)
 
