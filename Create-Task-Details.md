@@ -31,6 +31,8 @@ Project Components
 
 ## William Li
 
+[Link to Collegeboard notes and quiz](https://docs.google.com/document/d/1JlCWDvBfgdGk6yeL6dtcpMhvRKLAqF3XmNti3TT9wHY/edit#bookmark=id.jnyjy7uka99s)
+
 Project - [Timer](https://github.com/aidanywu/furious_five/blob/main/templates/timer.html)
 
 Details - running currently in project (Home -> Timekeeping -> Tomato Timer)
