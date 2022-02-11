@@ -15,7 +15,7 @@ Project - [Rock Paper Scissors](https://github.com/aidanywu/furious_five/blob/ma
 
 Details - running currently in project (Home -> Minigames -> Rock Paper Scissors)
 
-WIP - Adding a better GUI and more functionality
+WIP - Adding a better GUI and more functionality. Maybe add a win counter.
 
 ## William Li
 
