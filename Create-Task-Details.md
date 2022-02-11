@@ -39,15 +39,15 @@ WIP - needs optimizing (right now it glitches when you hit start timer too many 
 
 Collegeboard Requirements:
 
-* Instructions for input from one of the following:□ Instructions for input from one of the following:
+* Instructions for input from one of the following:
 
-* * the user (including user actions that trigger events)
+  * the user (including user actions that trigger events)
 
-* * a device
+  * a device
 
-* * an online data stream
+  * an online data stream
 
-* * a file
+  * a file
 
 * Use of at least one list (or other collection type) to represent a collection of
 data that is stored and used to manage program complexity and help fulfill
