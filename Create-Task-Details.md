@@ -24,3 +24,23 @@ Project - [Timer](https://github.com/aidanywu/furious_five/blob/main/templates/t
 Details - running currently in project (Home -> Timekeeping -> Tomato Timer)
 
 WIP - needs optimizing (right now it glitches when you hit start timer too many times, so I want to get rid of the start button after it's been pressed once. I also want to get the debug features working, and also a debug mode where every timer duration is 1 or 2 seconds. Additionally I want to add features where you can change the timer length, add time, reset timer, etc.)
+
+## Soren
+Create Task Requirements Met
+* User actions that trigger events
+* Use of list or other collection type to make data easier to develop or maintain
+* At least one procedure with one or more parameters
+* Calling the procedure
+* An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure
+* Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
+
+Create Task: Art Gallery Project
+* Showcase works by various artists and give quotes, info, and brief descriptions as to why or how they inspire you.
+
+Project Components
+* Buttons for each separate gallery dedicated to a certain artist or type of art
+* Lists of each art piece belonging in a certain gallery
+* Procedure to show the correct art pieces upon the user input (button press)
+* CSS animation/hover: When the user hovers over a drawing, text description pops up
+
+[Link to Notes](https://docs.google.com/document/d/1Avc5kdhr4JB_pN7sum7et9n1Zrrovus6btT_LmoVAKU/edit?usp=sharing)
