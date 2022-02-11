@@ -39,7 +39,7 @@ WIP - needs optimizing (right now it glitches when you hit start timer too many 
 
 Collegeboard Requirements:
 
-[ ] Instructions for input from one of the following:
+ - [ ] Instructions for input from one of the following:
 
   * the user (including user actions that trigger events), a device, an online data stream, a file
 
