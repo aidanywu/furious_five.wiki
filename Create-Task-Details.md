@@ -73,7 +73,7 @@ body of the selected procedure
 
 * For loop discussed above
 
- - [ ] Instructions for output (tactile, audible, visual, or textual) based on input and
+ - [x] Instructions for output (tactile, audible, visual, or textual) based on input and
 program functionality
 
 * Timer countdown shown on html page
