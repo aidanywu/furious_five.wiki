@@ -17,6 +17,18 @@ Details - running currently in project (Home -> Minigames -> Rock Paper Scissors
 
 WIP - Adding a better GUI and more functionality. Maybe add a win counter.
 
+Create Task Requirements Met
+* User actions that trigger events (Complete)
+* Use of list or other collection type to make data easier to develop or maintain (In progress)
+* At least one procedure with one or more parameters (Complete)
+* Calling the procedure (Complete)
+* An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure (Complete)
+* Instructions for output (tactile, audible, visual, or textual) based on input and program functionality (Complete)
+
+Project Components
+* Three buttons for selecting rock paper scissors
+* Displays prompt
+
 ## William Li
 
 Project - [Timer](https://github.com/aidanywu/furious_five/blob/main/templates/timer.html)
