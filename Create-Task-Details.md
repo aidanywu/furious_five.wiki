@@ -17,7 +17,7 @@ Details - running currently in project (Home -> Minigames -> Rock Paper Scissors
 
 WIP - Adding a better GUI and more functionality. Maybe add a win counter.
 
-Create Task Requirements Met
+Create Task Requirements
 * User actions that trigger events (Complete)
 * Use of list or other collection type to make data easier to develop or maintain (In progress)
 * At least one procedure with one or more parameters (Complete)
