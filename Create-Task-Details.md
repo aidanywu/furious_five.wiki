@@ -65,7 +65,15 @@ Details - running currently in project (Home -> Timekeeping -> Tomato Timer)
 
 This feature is a timer that cycles through timers of length 25 minutes, then 5 minutes. After 3 cycles there is a 30 minute timer for a break, then it resets to the beginning. This timer is a good pacer for students trying to study. Later the lengths of the timer will be customizable.
 
-WIP - needs optimizing (right now it glitches when you hit start timer too many times, so I want to get rid of the start button after it's been pressed once. I also want to get the debug features working, and also a debug mode where every timer duration is 1 or 2 seconds. Additionally I want to add features where you can change the timer length, add time, reset timer, etc.)
+### WIP 
+
+ - [ ] needs optimizing (right now it glitches when you hit start timer too many times, so I want to get rid of the start button after it's been pressed once. 
+
+ - [ ] I also want to get the debug features working, 
+
+ - [ ] also a debug mode where every timer duration is 1 or 2 seconds. 
+
+ - [ ] Additionally I want to add features where you can change the timer length, add time, reset timer, etc. These parameters will go into a list.
 
 Collegeboard Requirements:
 
