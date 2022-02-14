@@ -69,7 +69,7 @@ This feature is a timer that cycles through timers of length 25 minutes, then 5 
 
  - [ ] needs optimizing (right now it glitches when you hit start timer too many times, so I want to get rid of the start button after it's been pressed once. 
 
- - [ ] I also want to get the debug features working, 
+ - [x] I also want to get the debug features working, 
 
  - [ ] also a debug mode where every timer duration is 1 or 2 seconds. 
 
