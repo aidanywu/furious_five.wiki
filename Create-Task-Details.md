@@ -109,16 +109,16 @@ program functionality
 * Timer countdown shown on html page
 
 ## Soren
-Create Task Requirements Met
+Create Task: Art Gallery Project
+* Overview: Showcase works by various artists and give quotes, info, and brief descriptions as to why or how they inspire you.
+
+Create Task Requirements
 * User actions that trigger events
 * Use of list or other collection type to make data easier to develop or maintain
 * At least one procedure with one or more parameters
 * Calling the procedure
 * An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure
 * Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
-
-Create Task: Art Gallery Project
-* Overview: Showcase works by various artists and give quotes, info, and brief descriptions as to why or how they inspire you.
 
 Project Components
 * Buttons for each separate gallery dedicated to a certain artist or type of art. Clicking a button will open a gallery, and hovering over items in a gallery will prompt animations (e.g. text description shows).
