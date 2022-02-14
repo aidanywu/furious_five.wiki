@@ -92,12 +92,14 @@ Create Task Requirements Met
 * Instructions for output (tactile, audible, visual, or textual) based on input and program functionality
 
 Create Task: Art Gallery Project
-* Showcase works by various artists and give quotes, info, and brief descriptions as to why or how they inspire you.
+* Overview: Showcase works by various artists and give quotes, info, and brief descriptions as to why or how they inspire you.
 
 Project Components
-* Buttons for each separate gallery dedicated to a certain artist or type of art
-* Lists of each art piece belonging in a certain gallery
-* Procedure to show the correct art pieces upon the user input (button press)
-* CSS animation/hover: When the user hovers over a drawing, text description pops up
+* Buttons for each separate gallery dedicated to a certain artist or type of art. Clicking a button will open a gallery, and hovering over items in a gallery will prompt animations (e.g. text description shows).
+* A list where each list item represents an art piece. Just as there is a button for each gallery, there will also be a list for each gallery.
+* A procedure that is called when the user clicks a button, prompting a gallery to open. The button ID will be passed through the procedure as a parameter, so that the correct gallery opens.
+* See above (The procedure will be called when the user clicks a button)
+* Iteration: The procedure will repeatedly show the elements on the list (So, with each iteration, it will show 1 art piece. When the procedure has completed running, all pieces will be shown)
+* User input taken: Clicking and hovering; possibly text entry (comments). 
 
 [Link to Notes](https://docs.google.com/document/d/1Avc5kdhr4JB_pN7sum7et9n1Zrrovus6btT_LmoVAKU/edit?usp=sharing)
