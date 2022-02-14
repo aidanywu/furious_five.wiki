@@ -19,11 +19,17 @@ WIP - Adding a better GUI and more functionality. Maybe add a win counter.
 
 Create Task Requirements
 * User actions that trigger events (Complete)
+  * Buttons to pick rock, paper, or scissors
 * Use of list or other collection type to make data easier to develop or maintain (In progress)
+  * Win counter (In progress)
 * At least one procedure with one or more parameters (Complete)
+  * If else statements that determine if the user wins
 * Calling the procedure (Complete)
+  * If else statements that determine if the user wins
 * An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure (Complete)
+  * If else statements that determine if the user wins
 * Instructions for output (tactile, audible, visual, or textual) based on input and program functionality (Complete)
+  * Prompts that display if the user won
 
 Project Components
 * Three buttons for selecting rock paper scissors
