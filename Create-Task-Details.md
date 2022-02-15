@@ -2,31 +2,38 @@
 
 ## Vaishavi Jayashankar
 
-Project - 4-Function Calculator [(Code)](https://docs.google.com/document/d/1ihcfASxU-qed3BZCdALNmFjTqxmxcIAFpRq286g-K6c/edit?usp=sharing)
+Project - [4-Function Calculator](https://docs.google.com/document/d/1ihcfASxU-qed3BZCdALNmFjTqxmxcIAFpRq286g-K6c/edit?usp=sharing)
 
 
 Details - running currently in project (Home -> Subject List -> Math Calculator)
 
 WIP - fixing styling (fix weird resizing in display view-?)
 
-**Create Task Guidelines:**
+### Create Task Guidelines:
 
-User input: **the User is going to be inputting functions**
+**Instructions For Input:**
 
-Use of at least one list (or another collection type) to represent a collection of
-data that is stored and used to manage program complexity and help fulfill
-the program’s purpose: **calculations will be stored in a list**
+* the User is going to be inputting functions 
 
-At least one procedure that contributes to the program’s intended purpose,
-where you have defined: the procedure’s name, the return type (if necessary), one or more parameters, etc.: **The procedure will take in user input and calculate integers. If a user is going to be typing in multiple numbers at a time, the procedure backs up each number into the form of a string so that the numbers don't add up to one another. This will allow the user to calculate larger numbers.**
+**Use of at least one list (or another collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose**
 
-An algorithm that includes sequencing, selection, and iteration that is in the
-body of the selected procedure: **it will use sequencing in the procedure**
+* Calculations will be stored in a list
 
-Calls to your student-developed procedure: **will be a student-developed procedure**
+**At least one procedure that contributes to the program’s intended purpose, where you have defined: the procedure’s name, the return type (if necessary), one or more parameters, etc.**
 
-Instructions for output (tactile, audible, visual, or textual) based on input and
-program functionality: **the output will be visual; calculations will be displayed on the screen per calculation the user makes**
+* The procedure will take in user input and calculate integers. If a user is going to be typing in multiple numbers at a time, the procedure backs up each number into the form of a string so that the numbers don't add up to one another. This will allow the user to calculate larger numbers.
+
+**An algorithm that includes sequencing, selection, and iteration that is in the body of the selected procedure**
+
+* It will use sequencing in the procedure since each piece of code happens one after another
+
+**Calls To Your Student-Developed Procedure**
+
+* will be a student-developed procedure
+
+**Instructions for output (tactile, audible, visual, or textual) based on input and program functionality**
+
+* Calculations will be displayed on the screen per calculation the user makes (visual output aka calculations that the user intiates)
 
 
 ## Aidan Wu and William Wu
@@ -54,6 +61,7 @@ Create Task Requirements
 Project Components
 * Three buttons for selecting rock paper scissors
 * Displays prompt
+
 
 ## William Li
 
