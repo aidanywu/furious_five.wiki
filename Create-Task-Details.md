@@ -74,13 +74,15 @@ This feature is a timer that cycles through timers of length 25 minutes, then 5 
 
 ### WIP 
 
- - [ ] needs optimizing (right now it glitches when you hit start timer too many times, so I want to get rid of the start button after it's been pressed once. 
+ - [x] needs optimizing (right now it glitches when you hit start timer too many times, so I want to get rid of the start button after it's been pressed once. 
 
  - [x] I also want to get the debug features working, 
 
- - [ ] also a debug mode where every timer duration is 1 or 2 seconds. 
+ - [x] also a debug mode where every timer duration is 1 or 2 seconds. 
 
- - [ ] Additionally I want to add features where you can change the timer length, add time, reset timer, etc. These parameters will go into a list.
+ - [x] Additionally I want to add features where you can change the timer length, 
+ - [ ] add time, 
+ - [ ] reset timer, etc. These parameters will go into a list.
 
 Collegeboard Requirements:
 
@@ -89,11 +91,11 @@ Collegeboard Requirements:
 * Input includes clicking start button by user. PLANNED: editing timer lengths, etc.
 
 
- - [ ] Use of at least one list (or other collection type) to represent a collection of
+ - [x] Use of at least one list (or other collection type) to represent a collection of
 data that is stored and used to manage program complexity and help fulfill
 the program’s purpose
 
-* PLANNED: Storing timer lengths in a list
+* Storing timer lengths in a list variable
 
 IMPORTANT:
 The data abstraction must make the program easier to develop (alternatives would
