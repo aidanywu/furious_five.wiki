@@ -151,6 +151,8 @@ Project Components
 * Iteration: The procedure will repeatedly show the elements on the list (So, with each iteration, it will show 1 art piece. When the procedure has completed running, all pieces will be shown)
 * User input taken: Clicking and hovering.
 
-[Link to Notes](https://docs.google.com/document/d/1Avc5kdhr4JB_pN7sum7et9n1Zrrovus6btT_LmoVAKU/edit?usp=sharing)
-[Link to Create Task video](https://www.loom.com/share/5e0e19adae294965b36e0b3c5b095004)
+[Link to Notes](https://docs.google.com/document/d/1Avc5kdhr4JB_pN7sum7et9n1Zrrovus6btT_LmoVAKU/edit?usp=sharing) 
+
+[Link to Create Task video](https://www.loom.com/share/5e0e19adae294965b36e0b3c5b095004) 
+
 [Link to Create Task prompt answers](https://docs.google.com/document/d/1JnNx-9XtYwewr44VLxsxjPlkd17A2Dp0ZgcoF4P2jVI/edit?usp=sharing)
