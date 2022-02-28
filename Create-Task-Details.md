@@ -64,6 +64,8 @@ Project Components
 * Score counter
 * Displays prompt when someone had reached 5 points and ends the game (also resets points)
 
+[Written Response](https://docs.google.com/document/d/1keWT7MrmS5GFyW7VN8Lk_oNG0_dmULlz15a1RpcJEMU/edit?usp=sharing)
+
 [1 Min Video](https://drive.google.com/file/d/1xhoq3nLFP4_F-czZmW8Du4US7FZrt_O-/view?usp=sharing)
 
 ## William Li
