@@ -1,16 +1,18 @@
 # Furious Five Create Task Plans
 
-## Vaishavi Jayashankar
+# Vaishavi Jayashankar
 
-Project - [4-Function Calculator](https://docs.google.com/document/d/1ihcfASxU-qed3BZCdALNmFjTqxmxcIAFpRq286g-K6c/edit?usp=sharing)
+### Project - [4-Function Calculator](https://docs.google.com/document/d/1ihcfASxU-qed3BZCdALNmFjTqxmxcIAFpRq286g-K6c/edit?usp=sharing)
 
-Details - running currently in project (Home -> Subject List -> Math Calculator)
+* [**Create Task Guidelines**](https://github.com/aidanywu/furious_five/wiki/Create-Task-Details/_edit#create-task-guidelines)
 
-Written responses: https://docs.google.com/document/d/1-cEOgEqU7CdsWWhsyQlTJNcKnc2usHczHN845HUrJl4/edit?usp=sharing
+* [**Written Response**](https://docs.google.com/document/d/1-cEOgEqU7CdsWWhsyQlTJNcKnc2usHczHN845HUrJl4/edit)
+
+Details - Running currently in project (Home -> Subject List -> Math Calculator) 
 
 WIP - none
 
-### Create Task Guidelines:
+### Create Task Guidelines
 
 **Instructions For Input:**
 
@@ -36,8 +38,10 @@ WIP - none
 
 * Calculations will be displayed on the screen per calculation the user makes (visual output aka calculations that the user intiates)
 
+### Written Response: 
 
-## Aidan Wu and William Wu
+
+# Aidan Wu and William Wu
 
 Project - [Rock Paper Scissors](https://github.com/aidanywu/furious_five/blob/main/templates/minigames/rockpaperscissors.html) (code)
 
@@ -70,7 +74,7 @@ Project Components
 
 [1 Min Video](https://drive.google.com/file/d/1xhoq3nLFP4_F-czZmW8Du4US7FZrt_O-/view?usp=sharing)
 
-## William Li
+# William Li
 
 [Link to Collegeboard notes and quiz](https://docs.google.com/document/d/1JlCWDvBfgdGk6yeL6dtcpMhvRKLAqF3XmNti3TT9wHY/edit#bookmark=id.jnyjy7uka99s)
 
@@ -133,7 +137,7 @@ program functionality
 
 * Timer countdown shown on html page
 
-## Soren
+# Soren
 Create Task: Art Gallery Project
 * Overview: Showcase some artworks by my favorite artists.
 
