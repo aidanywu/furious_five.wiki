@@ -154,9 +154,7 @@ Project Components
 * A procedure that is called when the user clicks a button, prompting a gallery to open. The button ID will be passed through the procedure as a parameter, so that the correct gallery opens.
 * See above (The procedure will be called when the user clicks a button)
 * Iteration: The procedure will repeatedly show the elements on the list (So, with each iteration, it will show 1 art piece. When the procedure has completed running, all pieces will be shown)
-* User input taken: Clicking and hovering.
-
-[Link to Notes](https://docs.google.com/document/d/1Avc5kdhr4JB_pN7sum7et9n1Zrrovus6btT_LmoVAKU/edit?usp=sharing) 
+* User input taken: Clicking and hovering. 
 
 [Link to Create Task video](https://www.loom.com/share/5e0e19adae294965b36e0b3c5b095004) 
 
