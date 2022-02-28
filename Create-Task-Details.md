@@ -28,7 +28,7 @@ WIP - minor css/styling edits
 
 **Calls To Your Student-Developed Procedure**
 
-* will be a student-developed procedure
+* will be a student-developed procedure that saves answers for calculation as a variable and by using arrays and multiple variables, the program will display the answers of the last 6 calculations the user makes
 
 **Instructions for output (tactile, audible, visual, or textual) based on input and program functionality**
 
