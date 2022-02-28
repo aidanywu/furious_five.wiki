@@ -10,6 +10,8 @@
 
 * [**Create Task Video**](https://drive.google.com/file/d/1__l-X63cNrEr4FOH9hwNYXpQ8KkSDkqX/view?usp=sharing)
 
+* [**Notes**](https://docs.google.com/document/d/1Avc5kdhr4JB_pN7sum7et9n1Zrrovus6btT_LmoVAKU/edit?usp=sharing)
+
 
 ## Create Task Guidelines
 
