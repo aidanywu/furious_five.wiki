@@ -6,7 +6,7 @@ Project - [4-Function Calculator](https://docs.google.com/document/d/1ihcfASxU-q
 
 Details - running currently in project (Home -> Subject List -> Math Calculator)
 
-WIP - minor css/styling edits
+WIP - none
 
 ### Create Task Guidelines:
 
