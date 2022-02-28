@@ -10,7 +10,6 @@
 
 * [**Create Task Video**](https://drive.google.com/file/d/1__l-X63cNrEr4FOH9hwNYXpQ8KkSDkqX/view?usp=sharing)
 
-* WIP - none
 
 ## Create Task Guidelines
 
@@ -37,8 +36,6 @@
 **Instructions for output (tactile, audible, visual, or textual) based on input and program functionality**
 
 * Calculations will be displayed on the screen per calculation the user makes (visual output aka calculations that the user intiates)
-
-### Written Response: 
 
 
 # Aidan Wu and William Wu
