@@ -4,19 +4,19 @@
 
 ### Project - [4-Function Calculator](https://docs.google.com/document/d/1ihcfASxU-qed3BZCdALNmFjTqxmxcIAFpRq286g-K6c/edit?usp=sharing)
 
-* [**Create Task Guidelines**](https://github.com/aidanywu/furious_five/wiki/Create-Task-Details/_edit#create-task-guidelines)
+* Details - Running currently in project (Home -> Subject List -> Math Calculator) 
 
 * [**Written Response**](https://docs.google.com/document/d/1-cEOgEqU7CdsWWhsyQlTJNcKnc2usHczHN845HUrJl4/edit)
 
-Details - Running currently in project (Home -> Subject List -> Math Calculator) 
+* [**Create Task Video**](https://drive.google.com/file/d/1__l-X63cNrEr4FOH9hwNYXpQ8KkSDkqX/view?usp=sharing)
 
-WIP - none
+* WIP - none
 
-### Create Task Guidelines
+## Create Task Guidelines
 
 **Instructions For Input:**
 
-* the User is going to be inputting functions 
+* the User is going to be inputting functions to calculate by pressing buttons that correspond with certain numbers or calculative functions (i.e addition, subtraction, multiplication, division)
 
 **Use of at least one list (or another collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose**
 
