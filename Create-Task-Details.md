@@ -6,6 +6,8 @@ Project - [4-Function Calculator](https://docs.google.com/document/d/1ihcfASxU-q
 
 Details - running currently in project (Home -> Subject List -> Math Calculator)
 
+Written responses: https://docs.google.com/document/d/1-cEOgEqU7CdsWWhsyQlTJNcKnc2usHczHN845HUrJl4/edit?usp=sharing
+
 WIP - none
 
 ### Create Task Guidelines:
