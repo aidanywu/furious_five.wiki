@@ -16,7 +16,7 @@ WIP - none
 
 **Use of at least one list (or another collection type) to represent a collection of data that is stored and used to manage program complexity and help fulfill the program’s purpose**
 
-* Calculations will be stored in a list
+* Calculations will be stored in an array
 
 **At least one procedure that contributes to the program’s intended purpose, where you have defined: the procedure’s name, the return type (if necessary), one or more parameters, etc.**
 
