@@ -37,7 +37,7 @@ WIP - minor css/styling edits
 
 ## Aidan Wu and William Wu
 
-Project - [Rock Paper Scissors](https://github.com/aidanywu/furious_five/blob/main/templates/minigames/rockpaperscissors.html)
+Project - [Rock Paper Scissors](https://github.com/aidanywu/furious_five/blob/main/templates/minigames/rockpaperscissors.html) (code)
 
 Details - running currently in project (Home -> Minigames -> Rock Paper Scissors)
 
